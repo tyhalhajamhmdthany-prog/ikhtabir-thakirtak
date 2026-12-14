@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#120a22"><title>اختبر ذاكرتك</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+<script defer src="game.js"></script>
+</head>
+<body>
+<main class="page">
+<header class="header"><div class="logo">🍓</div><p class="eyebrow">تحدّي الذاكرة</p><h1>اختبر <span>ذاكرتك</span></h1><p class="subtitle">اقلب الكروت وطابق الفواكه المتشابهة قبل انتهاء الوقت!</p></header>
+<section class="game-panel">
+<div class="stats">
+<div class="stat"><span class="stat-icon">⭐</span><span class="stat-label">السكور</span><strong id="score">0</strong></div>
+<div class="stat"><span class="stat-icon">⏱️</span><span class="stat-label">الوقت</span><strong id="time">90</strong></div>
+<div class="stat"><span class="stat-icon">🍇</span><span class="stat-label">الأزواج</span><strong id="pairs">0 / 8</strong></div>
+</div>
+<div class="progress-track"><div id="progress" class="progress-fill"></div></div>
+<div class="game-toolbar"><span id="message" aria-live="polite">اضغطي «ابدئي اللعب» باش يبدأ التحدّي 🍒</span><div class="actions"><button id="sound-toggle" class="tool-button">🔊 الصوت يعمل</button><button id="restart" class="tool-button">↻ إعادة اللعب</button></div></div>
+<div id="game-container" class="game-container"></div>
+<p class="hint">💡 كل زوج صحيح يعطيك 100 نقطة، وحاولي تتذكري أماكن الفواكه.</p>
+</section><footer>HTML · CSS · JavaScript · Phaser 3</footer>
+</main>
+<div id="overlay" class="overlay"><div class="modal"><div id="modal-emoji" class="modal-emoji">🍉</div><p class="modal-kicker">اختبر ذاكرتك</p><h2 id="modal-title">جاهزة للتحدّي؟</h2><p id="modal-text">عندك 90 ثانية لمطابقة 8 أزواج من الفواكه.</p><button id="start" class="primary-button">ابدئي اللعب ←</button></div></div>
+</body></html>

@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ikhtabir-thakirtak
+    runtime: static
+    buildCommand: ""
+    staticPublishPath: .
